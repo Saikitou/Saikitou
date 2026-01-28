@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DevQewp/" align="center" ><img align="center"  alt="" src="https://visitor-badge.laobi.icu/badge?page_id=DevdQewp"></a>
+  <a href="https://github.com/Saikitou/" align="center" ><img align="center"  alt="" src="https://visitor-badge.laobi.icu/badge?page_id=Sikitou"></a>
 </p>
 
 ---
@@ -20,6 +20,7 @@
 - 👨‍💻 Minecraft Developer & Software egineer, I am constantly developing plugins and applications for discord, exploring new languages to expand my knowledge.
 - 💬 I am currently working on developing Minecraft servers, specifically in Java.
 - 🌱 I am currently working at _[Flare Developement](https://dsc.gg/flaredev)_ as CEO and as a Developer at _[VelyPvP Network](https://discord.gg/rM4kP7G3W6)_.
+- 🌍 I worked in: SoftMC, VeltPvP, FireCraft, VolcanicMC, LegendsPvP, Stray PvP and different communities.
 
 ## 🛠 &nbsp;Knowledge In
 
@@ -53,19 +54,19 @@
  
  <div align=center>
   
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DevQewp&theme=github_dark)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Saikitou&theme=github_dark)
 
  </div>
  
  ### 📈 Activity Graph
  
- [![Qewp's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=DevQewp&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
+ [![Qewp's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Saikitou&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ### 📊 Most Used Language
 
  <div align=center>
   
-[![](https://github-readme-stats.vercel.app/api/top-langs?username=DevQewp&show_icons=true&locale=en&layout=compact&theme=radical)]()  
+[![](https://github-readme-stats.vercel.app/api/top-langs?username=Sikitou&show_icons=true&locale=en&layout=compact&theme=radical)]()  
   
  </div>
 
