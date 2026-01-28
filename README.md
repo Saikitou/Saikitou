@@ -66,7 +66,7 @@
 
  <div align=center>
   
-[![](https://github-readme-stats.vercel.app/api/top-langs?username=Sikitou&show_icons=true&locale=en&layout=compact&theme=radical)]()  
+[![](https://github-readme-stats.vercel.app/api/top-langs?username=Saikitou&show_icons=true&locale=en&layout=compact&theme=radical)]()  
   
  </div>
 
