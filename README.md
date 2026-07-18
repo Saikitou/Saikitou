@@ -19,7 +19,7 @@
 
 - 👨‍💻 Minecraft Developer & Software egineer, I am constantly developing plugins and applications for discord, exploring new languages to expand my knowledge.
 - 💬 I am currently working on developing Minecraft servers, specifically in Java.
-- 🌱 I am currently working at _[Flare Developement](https://dsc.gg/flaredev)_ as CEO and as a Developer at _[SantiaskoRP]([https://discord.gg/rM4kP7G3W6])_.
+- 🌱 I am currently working at _[Flare Developement](https://dsc.gg/flaredev)_ as CEO and as a Developer at _[SantiaskoRP](https://discord.gg/rM4kP7G3W6)_.
 - 🌍 I worked in: SoftMC, VeltPvP, FireCraft, VolcanicMC, LegendsPvP, Stray PvP and different communities.
 
 ## 🛠 &nbsp;Knowledge In
